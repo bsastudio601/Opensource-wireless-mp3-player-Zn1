@@ -1,10 +1,4 @@
 
-## Links and Sources 
-
-* onshape model link: https://cad.onshape.com/documents/6519192618c5c115dc223153/w/5aded61e4832141a342ea1ea/e/3d287700c3d137a56fc1d809
-
-* pcb: 
-
 <h1 align="center">Opensource-wireless-mp3-player-Zn1</h1>
 
 <p align="center">
@@ -12,7 +6,7 @@
 </p>
 
 <p align="center">
-  A simple mp3 player powered by esp32 wroom 32 that supports classic bluetooth. Meaning you can connect your wireless earbuds and headphones! But it can do much more than that!</p>
+  A simple mp3 player powered by <b>esp32-wroom-32</b> that supports classic bluetooth. Meaning you can connect your wireless earbuds and headphones! But it can do much more than that!</p>
 
 <p align="center">
   <a href="https://cad.onshape.com/documents/6519192618c5c115dc223153/w/5aded61e4832141a342ea1ea/e/3d287700c3d137a56fc1d809">3D model (Onshape)</a> ·
@@ -21,17 +15,22 @@
 
 # PCB Design
 
-The pcb is designed around esp32 wroom 32 which supports a2dp making it significantly easier to directly send audio to your earbuds. 
+The pcb is designed around **esp32-wroom-32** which supports **A2DP** making it significantly easier to directly send audio to your earbuds. 
 
-But There is also and option for wired earphones which uses pmc5102A a reliable chip.
+- But There is also and option for wired earphones which uses pmc5102A a reliable chip.
 
-Next for the display im using a classis 1.3 inch oled panel (you can use any color but im using white)
+- Next for the display im using a classis 1.3 inch oled panel (you can use any color but im using white)
 
-classis tp4056 and ap2112k 3.3v ldo is used it should work fine for our project.
+- classis tp4056 and ap2112k 3.3v ldo is used it should work fine for our project.
+
+> [!NOTE]
+> You can skip the CH340 Programmer chip and its components and use the programming pads to programm with a separate programmer.
 
 ## images of pcb and schematic 
-![pcb](Assets/pcb.png)
-![sch](Assets/schematic.png)
+
+| Schematic | PCB |
+|-----------|-----|
+| ![Schematic](Assets/schematic.png) | ![PCB](Assets/pcb.png) |
 
 # Case Design
 
@@ -46,9 +45,9 @@ The case is meant to be printed in **clear SLA resin** (for example from JLCPCB)
 
 ## images of the case
 
-| Render | Full model |
-|--------|-----------|
-| ![Render](Assets/render.png) | ![Full model](Assets/full_model.png) |
+| Full model |
+|------------|
+| ![Full model](Assets/full_model.png) |
 
 | Top | Bottom |
 |-----|--------|
