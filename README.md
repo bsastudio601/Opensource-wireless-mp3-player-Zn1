@@ -1,7 +1,9 @@
-
-<h1 align="center">Opensource-wireless-mp3-player-Zn1</h1>
 ![Status](https://img.shields.io/badge/status-in%20progress-orange)
 ![License](https://img.shields.io/badge/license-MIT-blue)
+
+
+<h1 align="center">Opensource-wireless-mp3-player-Zn1</h1>
+
 
 <p align="center">
   <img src="Assets/render.png" width="600" alt="Render of the Zn1 MP3 player case">
@@ -11,12 +13,13 @@
   A simple mp3 player powered by <b>esp32-wroom-32</b> that supports classic bluetooth. Meaning you can connect your wireless earbuds and headphones! But it can do much more than that!</p>
 
 <p align="center">
-  <a href="https://cad.onshape.com/documents/6519192618c5c115dc223153/w/5aded61e4832141a342ea1ea/e/3d287700c3d137a56fc1d809">3D model (Onshape)</a> ·
-  <a href="https://kicanvas.org/?github=https://github.com/bsastudio601/Opensource-wireless-mp3-player-Zn1/blob/main/PCB/Opensource-wireless-mp3-player.kicad_pcb">PCB viewer</a>
+  <a href="https://cad.onshape.com/documents/6519192618c5c115dc223153/w/5aded61e4832141a342ea1ea/e/3d287700c3d137a56fc1d809">View 3D Model (Onshape)</a> ·
+  <a href="https://kicanvas.org/?github=https://github.com/bsastudio601/Opensource-wireless-mp3-player-Zn1/blob/main/PCB/Opensource-wireless-mp3-player.kicad_pcb">View PCB</a>
+  <a href="https://kicanvas.org/?github=https://github.com/bsastudio601/Opensource-wireless-mp3-player-Zn1/blob/main/PCB/Opensource-wireless-mp3-player.kicad_sch">View Schematic</a>
 </p>
 
 > [!CAUTION]
-> ** As of now do not attempt to built it. I still have to built and test it myself to make it polished. This message will be removed once im confident enough to encourage others to follow this repo.
+> ** As of now do not attempt to built it. I still have to built and test it myself to make it polished. This message will be removed once im confident enough to encourage others to follow this repo. **
 
 # Contents
 - [PCB Design](#pcb-design)
@@ -101,7 +104,7 @@ The case is meant to be printed in **clear SLA resin** (for example from JLCPCB)
 - if you are using external programmer just connect the RX TX BOOT EN GND and V+ wires corretly and upload the code as usual.
 
 > [!CAUTION]
-> CODE IS NOT FINISHED RIGHT NOW. EXPECT TO GET FULL RELEASE IN MID 2027.
+> CODE IS NOT FINISHED RIGHT NOW. IT IS A PROOF OF CONEPECT TEST CODE. I CANT CODE ANY FURTHER WITHOUT TESTING WITH THE MODULES BUT EXPECT TO GET FULL RELEASE IN MID 2027.
 
 ## Step 3: Assembly
 
