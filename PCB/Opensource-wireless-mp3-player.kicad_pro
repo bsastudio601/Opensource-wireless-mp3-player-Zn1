@@ -553,7 +553,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../PRODUCTION/pcb/",
       "specctra_dsn": "",
       "step": "Opensource-wireless-mp3-playerv10pcbfull.step",
       "vrml": ""
@@ -758,7 +758,7 @@
         "uuid": "8fd6bc52-d1a8-43d4-9846-268a5e663683"
       }
     ],
-    "used_designators": "#PWR5,#PWR46,#PWR48-49,#PWR51,C29,C33,C36,DS2,J1,MICRO_SD1,R17-18,R20-22,SW1,U8-9",
+    "used_designators": "#PWR5,#PWR46,#PWR48-49,#PWR51,C29,C33,C36,DS2,J1,MICRO_SD1,Q1-2,Q4,R17-18,R20-22,SW1,U8-9",
     "variants": []
   },
   "sheets": [
